@@ -4,6 +4,7 @@ Sistema de rutas dinamicas para la recoleccion de basura. Contenedores con senso
 **Problema que atiende:** El servicio de recoleccion de basura actual funciona con rutas y horarios fijos, por lo que la recolección de los contenedores muchas veces se lleva a cabo cuando estos ya se encuentran llenos o desbordados. 
 
 **Stack**
+
 Dart
 - Flutter
   
@@ -24,5 +25,5 @@ Otras herramientas
 - Google OR-Tools
 
 Equipo
-Cruz Ibarra Jared
-Gonzalez Bolaños Jesus Aaron
+- Cruz Ibarra Jared
+- Gonzalez Bolaños Jesus Aaron
