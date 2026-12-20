@@ -41,7 +41,7 @@ Otras herramientas
 - Google Maps SDK for Android
 - Google OR-Tools
 
-[Prototipo de alta fidelidad] (https://www.figma.com/proto/fEDZxDGWswTTujDcJlDP22/Prototipo-de-alta-fidelidad?node-id=2047-267&p=f&t=Au49Zm9fFaHS1Cuy-1&scaling=min-zoom&content-scaling=fixed&page-id=2003%3A879)
+[Prototipo de alta fidelidad](https://www.figma.com/proto/fEDZxDGWswTTujDcJlDP22/Prototipo-de-alta-fidelidad?node-id=2047-267&p=f&t=Au49Zm9fFaHS1Cuy-1&scaling=min-zoom&content-scaling=fixed&page-id=2003%3A879)
 
 Equipo
 - Cruz Ibarra Jared
