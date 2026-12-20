@@ -20,6 +20,7 @@ _Sistema_
 - Calcular rutas dinámicas solo con los contenedores que lo necesitan.
 - Predecir cada día cuándo se llenará cada contenedor.
 
+
 **Stack**
 
 Dart
@@ -40,6 +41,12 @@ Otras herramientas
 - Wokwi
 - Google Maps SDK for Android
 - Google OR-Tools
+
+**Arquitectura**
+
+La app de Flutter se conecta a Firebase (autenticación y base de datos en tiempo real) y a una API en python que recalcula rutas y genera predicciones. Los sensores envían sus lecturas a la misma API.
+
+![Arquitectura de componentes](docs/img/arquitectura-componentes.png)
 
 [Prototipo de alta fidelidad](https://www.figma.com/proto/fEDZxDGWswTTujDcJlDP22/Prototipo-de-alta-fidelidad?node-id=2047-267&p=f&t=Au49Zm9fFaHS1Cuy-1&scaling=min-zoom&content-scaling=fixed&page-id=2003%3A879)
 
